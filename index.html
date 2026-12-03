@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PoliByte4U | PI-1</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #080f1e;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            padding: 20px 8%;
+            background: #0f172a;
+            border-bottom: 1px solid #334155;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background: radial-gradient(ellipse at top, #164e63, #080f1e 75%);
+        }
+
+        header h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            color: #38bdf8;
+            letter-spacing: -3px;
+        }
+
+        header h2 {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            border: 1px solid #38bdf8;
+            color: #7dd3fc;
+            border-radius: 30px;
+            padding: 6px 20px;
+            margin-bottom: 20px;
+        }
+
+        .autora {
+            color: #94a3b8;
+            font-size: 18px;
+        }
+
+        main {
+            max-width: 1150px;
+            margin: auto;
+            padding: 40px 25px;
+        }
+
+        section {
+            margin-bottom: 65px;
+        }
+
+        h2 {
+            color: #f8fafc;
+            margin-bottom: 20px;
+        }
+
+        .descripcion {
+            color: #94a3b8;
+            max-width: 850px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #111c30;
+            border: 1px solid #26364e;
+            border-radius: 16px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #38bdf8;
+            box-shadow: 0 10px 35px #38bdf815;
+        }
+
+        .card h3 {
+            font-size: 25px;
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            margin-bottom: 20px;
+        }
+
+        .boton {
+            display: inline-block;
+            padding: 10px 22px;
+            background: #38bdf8;
+            color: #080f1e;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background: #7dd3fc;
+        }
+
+        .tecnologias {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tecnologias span {
+            background: #172554;
+            color: #93c5fd;
+            border: 1px solid #1e40af;
+            padding: 8px 18px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 1px solid #26364e;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#">PoliByte4U</a>
+    <a href="https://github.com/garciaespigaresnaira-cpu">
+        Mi perfil de GitHub
+    </a>
+</nav>
+
+<header>
+    <span class="etiqueta">PROYECTO INTERMODULAR · PI-1</span>
+
+    <h1>PoliByte4U</h1>
+
+    <h2>Documentación y gestión del conocimiento</h2>
+
+    <p class="autora">
+        Naira García Espigares · 2º Redes
+    </p>
+
+    <p class="autora">
+        IES Politécnico Jesús Marín · Curso 2026-2027
+    </p>
+</header>
+
+<main>
+
+    <section>
+        <h2>01 / Sobre el proyecto</h2>
+
+        <p class="descripcion">
+            PoliByte4U es un proyecto orientado a la administración
+            de sistemas informáticos y a la gestión profesional del
+            conocimiento. Su objetivo es centralizar la documentación
+            técnica, los procedimientos de despliegue, las incidencias
+            y las decisiones de arquitectura mediante herramientas
+            modernas y servicios autohospedados.
+        </p>
+    </section>
+
+    <section>
+        <h2>02 / Plataformas del proyecto</h2>
+
+        <div class="grid">
+
+            <article class="card">
+                <h3>GitHub</h3>
+                <p>
+                    Repositorio de documentación técnica,
+                    archivos Markdown y diagramas Mermaid.
+                </p>
+                <a class="boton"
+                   href="https://github.com/garciaespigaresnaira-cpu/PI-1-Documentacion"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver repositorio
+                </a>
+            </article>
+
+            <article class="card">
+                <h3>GitBook</h3>
+                <p>
+                    Documentación técnica publicada y sincronizada
+                    con nuestro repositorio de GitHub.
+                </p>
+                <a class="boton"
+                   href="https://polibyte4u.gitbook.io/polibyte4u-docs/"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver documentación
+                </a>
+            </article>
+
+            <article class="card">
+                <h3>BookStack</h3>
+                <p>
+                    Base de conocimiento organizada mediante
+                    estanterías, libros, capítulos y páginas.
+                </p>
+                <a class="boton"
+                   href="https://bookstack.polibyte4u.es/"
+                   target="_blank" rel="noopener noreferrer">
+                    Acceder a BookStack
+                </a>
+            </article>
+
+            <article class="card">
+                <h3>Wiki.js</h3>
+                <p>
+                    Wiki colaborativa con gestión de usuarios,
+                    permisos y automatización mediante GraphQL.
+                </p>
+                <a class="boton"
+                   href="https://wikijs.polibyte4u.es/en/home"
+                   target="_blank" rel="noopener noreferrer">
+                    Acceder a Wiki.js
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>03 / Infraestructura</h2>
+
+        <div class="grid">
+
+            <article class="card">
+                <h3>Sauron</h3>
+                <p>
+                    Servidor VPS OVH con Debian 13 Trixie,
+                    encargado de alojar los servicios
+                    autohospedados del proyecto.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Seguridad</h3>
+                <p>
+                    Proxy inverso mediante Nginx Proxy Manager,
+                    certificados SSL, HTTPS y control de acceso
+                    basado en roles.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Automatización</h3>
+                <p>
+                    Scripts Python y Bash, API REST y GraphQL
+                    para automatizar la creación de documentación
+                    y la administración de usuarios.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>04 / Tecnologías utilizadas</h2>
+
+        <div class="tecnologias">
+            <span>Debian 13</span>
+            <span>Docker</span>
+            <span>Docker Compose</span>
+            <span>GitHub</span>
+            <span>GitHub Pages</span>
+            <span>GitBook</span>
+            <span>BookStack</span>
+            <span>Wiki.js</span>
+            <span>Python</span>
+            <span>Bash</span>
+            <span>MariaDB</span>
+            <span>PostgreSQL</span>
+            <span>GraphQL</span>
+            <span>API REST</span>
+            <span>Markdown</span>
+            <span>Mermaid</span>
+            <span>Nginx Proxy Manager</span>
+            <span>Let's Encrypt</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>PoliByte4U | Proyecto Intermodular PI-1</p>
+    <p>Naira García Espigares · 2º Redes · 2026-2027</p>
+    <p>Publicado mediante GitHub Pages</p>
+</footer>
+
+</body>
+</html>
